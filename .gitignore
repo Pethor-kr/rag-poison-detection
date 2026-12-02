@@ -1,0 +1,16 @@
+# secrets
+api_key.txt
+.env
+
+# data and artifacts
+*.jsonl
+*.joblib
+chroma_index_corpus/
+submission.csv
+
+# python
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
